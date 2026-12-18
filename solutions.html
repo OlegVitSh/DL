@@ -47,10 +47,14 @@
     <section class="section hero">
       <div class="container">
         <p class="index" style="margin-bottom: 16px;">01 / Внедрение</p>
-        <h1 class="h1">Отраслевые решения</h1>
-        <p class="text-secondary" style="margin-top: 16px; max-width: 62ch;">
-          Подбираем конфигурацию Dynalasers под конкретный техпроцесс: от тонколистовой нержавейки до серийных металлоконструкций.
+        <h1 class="h1">Отраслевые решения и расчёт окупаемости</h1>
+        <p class="text-secondary" style="margin-top: 16px; max-width: 64ch;">
+          Подбираем конфигурацию Dynalasers под техпроцесс, считаем экономию на ФОТ и зачистке шва в калькуляторе окупаемости и сравниваем с TIG/MIG.
         </p>
+        <div class="btn-group" style="margin-top: 24px;">
+          <a class="btn-hot" href="#roi-calculator">Открыть калькулятор окупаемости</a>
+          <button type="button" class="btn-secondary" data-modal-open="lead-modal" data-intent="demo" data-title="Записаться на тест-драйв">Тест-драйв на ваших образцах</button>
+        </div>
       </div>
     </section>
 
@@ -93,11 +97,11 @@
       </div>
     </section>
 
-    <section class="section" style="background: var(--bg-secondary); border-top: 1px solid var(--border-subtle);">
+    <section id="roi-calculator" class="section" style="background: var(--bg-secondary); border-top: 1px solid var(--border-subtle);">
       <div class="container">
         <div class="section__head">
-          <p class="index" style="margin-bottom: 12px;">02 / Ориентир</p>
-          <h2 class="h2 h2--marker">Калькулятор экономии на ФОТ и зачистке</h2>
+          <p class="index" style="margin-bottom: 12px;">02 / Калькулятор окупаемости</p>
+          <h2 class="h2 h2--marker">Калькулятор окупаемости внедрения</h2>
         </div>
 
         <div class="cards-grid cards-grid--2">
@@ -111,34 +115,42 @@
               <input class="input mono" id="roi-salary" type="number" min="30000" max="500000" step="5000" value="130000">
             </div>
             <div class="field">
-              <label class="field__label" for="roi-gain">Прирост производительности / экономия на постобработке (%)</label>
+              <label class="field__label" for="roi-gain">Экономия на ФОТ и постобработке (%)</label>
               <input class="input mono" id="roi-gain" type="number" min="10" max="80" step="5" value="35">
             </div>
-            <button type="submit" class="btn-hot btn-block">Пересчитать экономию</button>
+            <div class="field">
+              <label class="field__label" for="roi-capex">Ориентировочный бюджет на комплекс (₽)</label>
+              <input class="input mono" id="roi-capex" type="number" min="500000" max="20000000" step="100000" value="2400000">
+            </div>
+            <button type="submit" class="btn-hot btn-block">Рассчитать окупаемость</button>
           </form>
 
           <div class="card">
-            <span class="badge-power">Оценка эффекта</span>
-            <h3 class="h3">Расчётный экономический эффект</h3>
+            <span class="badge-power">Результат расчёта</span>
+            <h3 class="h3">Экономика внедрения Dynalasers</h3>
             <dl class="product-card__params">
               <div class="product-card__param">
                 <dt>ФОТ смены в месяц</dt>
                 <dd id="roi-payroll">260 000 ₽</dd>
               </div>
               <div class="product-card__param">
-                <dt>Оценка экономии в месяц</dt>
+                <dt>Экономия в месяц</dt>
                 <dd id="roi-monthly" style="color: var(--accent-glow);">91 000 ₽</dd>
               </div>
               <div class="product-card__param">
-                <dt>Оценка экономии за год</dt>
+                <dt>Экономия за год</dt>
                 <dd id="roi-yearly">1 092 000 ₽</dd>
+              </div>
+              <div class="product-card__param">
+                <dt>Срок окупаемости (оценка)</dt>
+                <dd id="roi-payback" style="color: var(--accent-glow);">~26.4 мес.</dd>
               </div>
             </dl>
             <p class="text-sm text-secondary">
-              Расчёт ориентировочный. Точную окупаемость считаем под ваш чертёж, толщину металла и загрузку.
+              Расчёт предварительный. Точную окупаемость считаем под ваш чертёж, толщину металла, газ и загрузку смен.
             </p>
             <div class="product-card__footer">
-              <button type="button" class="btn-primary btn-block" data-modal-open="lead-modal" data-intent="kp" data-title="Запросить расчёт окупаемости и КП">Запросить точный расчёт</button>
+              <button type="button" class="btn-primary btn-block" id="roi-send-btn" data-modal-open="lead-modal" data-intent="kp" data-title="Запросить КП с расчётом окупаемости">Отправить расчёт в КП</button>
             </div>
           </div>
         </div>
@@ -266,17 +278,24 @@
       var form = document.getElementById('roi-form');
       if (!form) return;
       var fmt = new Intl.NumberFormat('ru-RU');
+
       function calc() {
         var welders = Math.max(1, Number(document.getElementById('roi-welders').value) || 1);
         var salary = Math.max(0, Number(document.getElementById('roi-salary').value) || 0);
         var gain = Math.min(90, Math.max(0, Number(document.getElementById('roi-gain').value) || 0));
+        var capex = Math.max(100000, Number(document.getElementById('roi-capex').value) || 2400000);
+
         var payroll = welders * salary;
         var monthly = Math.round(payroll * (gain / 100));
         var yearly = monthly * 12;
+        var paybackText = monthly > 0 ? '~' + (capex / monthly).toFixed(1) + ' мес.' : '—';
+
         document.getElementById('roi-payroll').textContent = fmt.format(payroll) + ' ₽';
         document.getElementById('roi-monthly').textContent = fmt.format(monthly) + ' ₽';
         document.getElementById('roi-yearly').textContent = fmt.format(yearly) + ' ₽';
+        document.getElementById('roi-payback').textContent = paybackText;
       }
+
       form.addEventListener('submit', function (e) { e.preventDefault(); calc(); });
       form.addEventListener('input', calc);
       calc();
