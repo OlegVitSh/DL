@@ -1,0 +1,175 @@
+<!-- ===================== 1. HEADER ===================== -->
+<style>
+  .nav-panel[hidden],
+  .modal[hidden] { display: none !important; }
+</style>
+
+<div class="utility-bar">
+  <div class="container utility-bar__inner">
+    <span>Гарантия 24 месяца · Сервисный центр в РФ · КП за 1 рабочий день</span>
+    <a href="tel:+70000000000" class="mono num" style="color: var(--text-primary);">+7 (000) 000-00-00</a> <!-- заменить на реальный номер -->
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a href="index.html" aria-label="Dynalasers — на главную"
+       style="display:inline-flex;align-items:center;gap:var(--space-2);min-height:44px;font-family:var(--font-sans);font-weight:600;font-size:1.125rem;letter-spacing:.12em;color:var(--text-primary);text-decoration:none;">
+      <span aria-hidden="true" style="width:8px;height:8px;background:var(--accent-primary-hover);"></span>
+      DYNALASERS
+    </a>
+
+    <nav class="nav-desktop" aria-label="Основная навигация">
+      <a class="nav-link" href="index.html">Главная</a>
+      <a class="nav-link" href="catalog.html">Каталог</a>
+      <a class="nav-link" href="solutions.html">Решения</a>
+      <a class="nav-link" href="service.html">Сервис</a>
+      <a class="nav-link" href="videos.html">Видео</a>
+      <a class="nav-link" href="contacts.html">Контакты</a>
+      <button type="button" class="btn-primary" style="margin-left: var(--space-3);"
+              data-modal-open="lead-modal" data-intent="kp" data-title="Запросить КП">
+        Запросить КП
+      </button>
+    </nav>
+
+    <button type="button" class="nav-toggle" data-nav-toggle
+            aria-controls="nav-panel" aria-expanded="false" aria-label="Меню"
+            style="position:relative;z-index:201;">
+      <i class="fa-solid fa-bars" aria-hidden="true"></i>
+    </button>
+  </div>
+
+  <nav id="nav-panel" class="nav-panel" data-nav-panel hidden aria-label="Мобильная навигация"
+       style="padding-top: 80px;">
+    <a class="nav-link" href="index.html">Главная</a>
+    <a class="nav-link" href="catalog.html">Каталог</a>
+    <a class="nav-link" href="solutions.html">Решения</a>
+    <a class="nav-link" href="service.html">Сервис</a>
+    <a class="nav-link" href="videos.html">Видео</a>
+    <a class="nav-link" href="contacts.html">Контакты</a>
+    <a href="tel:+70000000000" class="mono num"
+       style="display:flex;align-items:center;min-height:56px;padding:0 var(--space-2);color:var(--text-primary);font-size:1.125rem;">
+      +7 (000) 000-00-00
+    </a>
+    <button type="button" class="btn-primary btn-block" style="margin-top: var(--space-4);"
+            data-modal-open="lead-modal" data-intent="kp" data-title="Запросить КП">
+      Запросить КП
+    </button>
+  </nav>
+</header>
+
+
+<!-- ===================== 2. FOOTER ===================== -->
+<footer style="background: var(--bg-secondary); border-top: 1px solid var(--border-subtle); padding-block: var(--space-8) var(--space-5);">
+  <div class="container">
+    <div class="cards-grid cards-grid--3">
+
+      <section aria-label="О компании">
+        <a href="index.html" aria-label="Dynalasers — на главную"
+           style="display:inline-flex;align-items:center;gap:var(--space-2);min-height:44px;font-weight:600;font-size:1.125rem;letter-spacing:.12em;color:var(--text-primary);text-decoration:none;">
+          <span aria-hidden="true" style="width:8px;height:8px;background:var(--accent-primary-hover);"></span>
+          DYNALASERS
+        </a>
+        <p class="text-sm text-secondary" style="margin-top: var(--space-3); max-width: 36ch;">
+          Аппараты ручной лазерной сварки <span class="mono num">800–1800</span> Вт.
+          Гарантия <span class="mono num">24</span> месяца, бесплатное обучение операторов, сервисный центр в РФ.
+        </p>
+      </section>
+
+      <nav aria-labelledby="footer-nav-title">
+        <h3 id="footer-nav-title" class="index" style="margin-bottom: var(--space-4);">Навигация</h3>
+        <ul style="display:flex;flex-direction:column;">
+          <li><a class="nav-link" style="padding:0;" href="index.html">Главная</a></li>
+          <li><a class="nav-link" style="padding:0;" href="catalog.html">Каталог</a></li>
+          <li><a class="nav-link" style="padding:0;" href="solutions.html">Отраслевые решения</a></li>
+          <li><a class="nav-link" style="padding:0;" href="service.html">Сервис и гарантия</a></li>
+          <li><a class="nav-link" style="padding:0;" href="videos.html">Видео</a></li>
+          <li><a class="nav-link" style="padding:0;" href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+
+      <section aria-labelledby="footer-contacts-title">
+        <h3 id="footer-contacts-title" class="index" style="margin-bottom: var(--space-4);">Контакты</h3>
+        <ul style="display:flex;flex-direction:column;gap:var(--space-2);">
+          <li>
+            <a href="tel:+70000000000" class="mono num" style="display:inline-flex;align-items:center;min-height:44px;color:var(--text-primary);">+7 (000) 000-00-00</a>
+          </li>
+          <li>
+            <a href="mailto:info@dynalasers.ru" style="display:inline-flex;align-items:center;min-height:44px;">info@dynalasers.ru</a>
+          </li>
+        </ul>
+        <button type="button" class="btn-secondary btn-block" style="margin-top: var(--space-4);"
+                data-modal-open="lead-modal" data-intent="demo" data-title="Записаться на тест-драйв">
+          Записаться на тест-драйв
+        </button>
+      </section>
+
+    </div>
+
+    <div style="margin-top: var(--space-8); padding-top: var(--space-5); border-top: 1px solid var(--border-subtle); display:flex; flex-direction:column; gap:var(--space-2);">
+      <p class="text-sm text-secondary">© 2026 Dynalasers. Все права защищены.</p>
+    </div>
+  </div>
+</footer>
+
+
+<!-- ===================== 3. MODAL ===================== -->
+<div id="lead-modal" class="modal" data-modal hidden aria-hidden="true"
+     role="dialog" aria-modal="true" aria-labelledby="lead-modal-title">
+  <div class="modal__overlay" data-modal-close></div>
+
+  <div class="modal__dialog" tabindex="-1">
+    <div class="modal__header">
+      <h2 id="lead-modal-title" class="modal__title">Запросить КП</h2>
+      <button type="button" class="modal__close" data-modal-close aria-label="Закрыть окно">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+    </div>
+
+    <div class="modal__body">
+      <form class="form" data-lead-form method="post" novalidate>
+        <p class="text-sm text-secondary">
+          Подготовим коммерческое предложение за <span class="mono num">1</span> рабочий день.
+        </p>
+
+        <input type="hidden" name="intent" value="kp">
+
+        <div class="field">
+          <label class="field__label" for="lead-name">Имя</label>
+          <input class="input" type="text" id="lead-name" name="name"
+                 autocomplete="name" placeholder="Как к вам обращаться" required>
+        </div>
+
+        <div class="field">
+          <label class="field__label" for="lead-phone">Телефон</label>
+          <input class="input" type="tel" id="lead-phone" name="phone"
+                 inputmode="tel" autocomplete="tel" placeholder="+7 900 123-45-67" required>
+        </div>
+
+        <div class="field">
+          <label class="field__label" for="lead-model">Модель или отрасль</label>
+          <select class="select" id="lead-model" name="model" required>
+            <option value="">Выберите модель или отрасль</option>
+            <optgroup label="Модели">
+              <option value="М30">М30 — 800 Вт</option>
+              <option value="М50">М50 — 1200 Вт</option>
+              <option value="М70">М70 — 1800 Вт</option>
+              <option value="D70">D70 — 1800 Вт, турбо-режим</option>
+            </optgroup>
+            <optgroup label="Не знаю, что выбрать">
+              <option value="Нужна консультация по подбору">Нужна консультация по подбору</option>
+            </optgroup>
+          </select>
+        </div>
+
+        <div class="modal__footer">
+          <button type="submit" class="btn-primary">Оставить заявку</button>
+        </div>
+
+        <p class="text-muted" style="font-size: max(0.8125rem, 13px);">
+          Нажимая кнопку, вы соглашаетесь на обработку персональных данных для связи по заявке.
+        </p>
+      </form>
+    </div>
+  </div>
+</div>
