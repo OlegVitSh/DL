@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Dynalasers — ручная лазерная сварка</title>
+  <title>Dynalasers — промышленный комплекс ручной лазерной сварки</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap&subset=cyrillic" rel="stylesheet">
@@ -12,14 +12,17 @@
 <body>
   <div class="utility-bar">
     <div class="container utility-bar__inner">
-      <span>Гарантия 24 месяца · Сервисный центр в РФ · КП за 1 рабочий день</span>
-      <a href="tel:+70000000000" class="mono">+7 (000) 000-00-00</a>
+      <span>Поставка · Инжиниринг · Сервис в РФ</span>
+      <div style="display:flex;gap:18px;align-items:center;">
+        <a href="service.html">Техдокументация</a>
+        <a href="tel:+70000000000" class="mono">+7 (000) 000-00-00</a>
+      </div>
     </div>
   </div>
 
   <header class="site-header">
     <div class="container site-header__inner">
-      <a href="index.html" class="site-footer__brand">DYNALASERS</a>
+      <a href="index.html" class="brand"><span class="brand__mark" aria-hidden="true"></span>DYNALASERS</a>
       <nav class="nav-desktop" aria-label="Основная навигация">
         <a class="nav-link" href="index.html">Главная</a>
         <a class="nav-link" href="catalog.html">Каталог</a>
@@ -43,30 +46,184 @@
     </nav>
   </header>
 
-  <main class="section hero">
-    <div class="container">
-      <h1 class="h1">Ручная лазерная сварка Dynalasers</h1>
-      <p class="text-secondary" style="margin-top: 16px; max-width: 58ch;">
-        Поставка, подбор под техпроцесс, пусконаладка и обучение операторов в РФ.
-      </p>
-      <div class="btn-group" style="margin-top: 28px;">
-        <button type="button" class="btn-hot" data-modal-open="lead-modal" data-intent="demo" data-title="Записаться на тест-драйв">Записаться на тест-драйв</button>
-        <a class="btn-secondary" href="catalog.html">Открыть каталог</a>
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero__grid">
+          <div>
+            <p class="eyebrow" style="margin-bottom: 18px;">01 / Производственные решения</p>
+            <h1 class="h1">Ручная лазерная сварка для серийных цехов</h1>
+            <p class="text-secondary" style="margin-top: 20px; max-width: 58ch;">
+              Разрабатываем и внедряем комплексы Dynalasers: подбор мощности под техпроцесс, сварка контрольных образцов, пусконаладка и сервисное сопровождение в РФ.
+            </p>
+            <div class="btn-group" style="margin-top: 28px;">
+              <button type="button" class="btn-hot" data-modal-open="lead-modal" data-intent="demo" data-title="Записаться на тест-драйв">Записаться на тест-драйв</button>
+              <a class="btn-secondary" href="catalog.html">Производственная линейка</a>
+            </div>
+          </div>
+
+          <aside class="hero__panel" aria-label="Ключевой фокус">
+            <div class="hero__counter">
+              <span>КОМПЛЕКС 01 / 06</span>
+              <span class="mono">800–1800 Вт</span>
+            </div>
+            <h2 class="h3">Контроль качества и внедрение</h2>
+            <p class="text-sm text-secondary" style="margin-top: 8px;">
+              Стабильный провар, минимальная постобработка и понятный регламент обучения операторов без простоя линии.
+            </p>
+            <dl class="spec-list" style="margin-top: 14px;">
+              <div class="spec-list__row"><dt>Гарантийный срок</dt><dd>24 месяца</dd></div>
+              <div class="spec-list__row"><dt>Подготовка КП</dt><dd>1 рабочий день</dd></div>
+              <div class="spec-list__row"><dt>Склад расходников</dt><dd>РФ</dd></div>
+            </dl>
+          </aside>
+        </div>
+
+        <div class="kpi-strip">
+          <div class="kpi-strip__cell">
+            <div class="kpi-strip__value mono">4</div>
+            <p class="text-sm text-secondary" style="margin-top: 4px;">модели в линейке (M30, M50, M70, D70)</p>
+          </div>
+          <div class="kpi-strip__cell">
+            <div class="kpi-strip__value mono">24 мес.</div>
+            <p class="text-sm text-secondary" style="margin-top: 4px;">гарантийная поддержка и диагностика</p>
+          </div>
+          <div class="kpi-strip__cell">
+            <div class="kpi-strip__value mono">1 день</div>
+            <p class="text-sm text-secondary" style="margin-top: 4px;">расчёт комплектации и КП под задачу</p>
+          </div>
+          <div class="kpi-strip__cell">
+            <div class="kpi-strip__value mono">3 в 1</div>
+            <p class="text-sm text-secondary" style="margin-top: 4px;">сварка, очистка и базовые операции</p>
+          </div>
+        </div>
       </div>
-    </div>
+    </section>
+
+    <section class="section section--grid">
+      <div class="container">
+        <div class="section__head section__head--split">
+          <div>
+            <p class="eyebrow" style="margin-bottom: 10px;">02 / Линейка оборудования</p>
+            <h2 class="h2">Аппараты Dynalasers</h2>
+          </div>
+          <a class="btn-secondary" href="catalog.html">Весь каталог и таблицы ТХ</a>
+        </div>
+
+        <div class="grid-4">
+          <article class="panel">
+            <div class="media-frame"><span class="media-frame__tag">M30 · 800 Вт</span></div>
+            <div class="tag-row"><span class="tag tag--hot">В наличии</span><span class="tag">Воздушное</span></div>
+            <h3 class="h3">Dynalasers M30</h3>
+            <p class="text-sm text-secondary">Тонколистовые сборки и выездные монтажные задачи.</p>
+            <div class="panel__footer">
+              <button type="button" class="btn-primary btn-block" data-modal-open="lead-modal" data-intent="kp" data-title="КП на M30">Запросить КП</button>
+            </div>
+          </article>
+
+          <article class="panel">
+            <div class="media-frame"><span class="media-frame__tag">M50 · 1200 Вт</span></div>
+            <div class="tag-row"><span class="tag tag--hot">В наличии</span><span class="tag">Воздушное</span></div>
+            <h3 class="h3">Dynalasers M50</h3>
+            <p class="text-sm text-secondary">Универсальный контур для цеховой сварки и ремонта.</p>
+            <div class="panel__footer">
+              <button type="button" class="btn-primary btn-block" data-modal-open="lead-modal" data-intent="kp" data-title="КП на M50">Запросить КП</button>
+            </div>
+          </article>
+
+          <article class="panel panel--featured">
+            <div class="media-frame"><span class="media-frame__tag">M70 · 1800 Вт</span></div>
+            <div class="tag-row"><span class="tag tag--accent">Хит внедрения</span><span class="tag">Воздушное</span></div>
+            <h3 class="h3">Dynalasers M70</h3>
+            <p class="text-sm text-secondary">Базовый выбор для серийных участков и плотной загрузки.</p>
+            <div class="panel__footer">
+              <button type="button" class="btn-hot btn-block" data-modal-open="lead-modal" data-intent="kp" data-title="КП на M70">Запросить КП</button>
+            </div>
+          </article>
+
+          <article class="panel">
+            <div class="media-frame"><span class="media-frame__tag">D70 · Turbo</span></div>
+            <div class="tag-row"><span class="tag tag--hot">В наличии</span><span class="tag">1800 Вт</span></div>
+            <h3 class="h3">Dynalasers D70</h3>
+            <p class="text-sm text-secondary">Сдвоенная архитектура и турбо-режим для сложных смен.</p>
+            <div class="panel__footer">
+              <button type="button" class="btn-primary btn-block" data-modal-open="lead-modal" data-intent="kp" data-title="КП на D70">Запросить КП</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section__head section__head--split">
+          <div>
+            <p class="eyebrow" style="margin-bottom: 10px;">03 / Инжиниринг и отрасли</p>
+            <h2 class="h2">Ваши задачи — наши решения</h2>
+          </div>
+          <a class="btn-secondary" href="solutions.html">Калькулятор и сравнение TIG/MIG</a>
+        </div>
+
+        <div class="grid-3">
+          <article class="panel">
+            <span class="eyebrow">01 / Нержавейка</span>
+            <h3 class="h3">Пищевое и медицинское оборудование</h3>
+            <p class="text-sm text-secondary">Чистый шов с контролируемым тепловложением и снижением объёма шлифовки.</p>
+          </article>
+          <article class="panel">
+            <span class="eyebrow">02 / ОВК и фасады</span>
+            <h3 class="h3">Вентиляция и металлоконструкции</h3>
+            <p class="text-sm text-secondary">Высокая повторяемость соединений на серийных узлах и коробах.</p>
+          </article>
+          <article class="panel">
+            <span class="eyebrow">03 / Машиностроение</span>
+            <h3 class="h3">Алюминий и спецсплавы</h3>
+            <p class="text-sm text-secondary">Быстрый ввод операторов за счёт понятных режимов и настройки под образец.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow" style="margin-bottom: 10px;">04 / География и контроль</p>
+          <h2 class="h2">Сопровождение на объектах заказчика</h2>
+        </div>
+
+        <div class="hub-list">
+          <div class="hub-item">
+            <span class="mono text-secondary" style="font-size:12px;">ЭТАП 01</span>
+            <h3 class="h3" style="margin-top:6px;">Аудит и тест на образцах</h3>
+            <p class="text-sm text-secondary" style="margin-top:8px;">Проверяем режимы до покупки на ваших заготовках.</p>
+          </div>
+          <div class="hub-item">
+            <span class="mono text-secondary" style="font-size:12px;">ЭТАП 02</span>
+            <h3 class="h3" style="margin-top:6px;">Пусконаладка и обучение</h3>
+            <p class="text-sm text-secondary" style="margin-top:8px;">Запускаем оборудование на площадке и обучаем персонал.</p>
+          </div>
+          <div class="hub-item">
+            <span class="mono text-secondary" style="font-size:12px;">ЭТАП 03</span>
+            <h3 class="h3" style="margin-top:6px;">Сервис и документация</h3>
+            <p class="text-sm text-secondary" style="margin-top:8px;">Паспорта, регламенты ТО, оптика и гарантийный контур в РФ.</p>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
     <div class="container">
-      <div class="cards-grid cards-grid--3">
+      <div class="grid-3">
         <section>
-          <a href="index.html" class="site-footer__brand">DYNALASERS</a>
-          <p class="text-sm text-secondary" style="margin-top: 12px;">Аппараты 800–1800 Вт, гарантия 24 месяца, сервис в РФ.</p>
+          <a href="index.html" class="brand"><span class="brand__mark" aria-hidden="true"></span>DYNALASERS</a>
+          <p class="text-sm text-secondary" style="margin-top: 12px;">
+            Поставка, внедрение и сервис аппаратов ручной лазерной сварки 800–1800 Вт.
+          </p>
         </section>
         <nav aria-label="Навигация в подвале">
-          <h3 class="index" style="margin-bottom: 16px;">Навигация</h3>
+          <p class="eyebrow" style="margin-bottom: 12px;">Разделы</p>
           <ul class="site-footer__list">
-            <li><a class="site-footer__link" href="index.html">Главная</a></li>
             <li><a class="site-footer__link" href="catalog.html">Каталог</a></li>
             <li><a class="site-footer__link" href="solutions.html">Отраслевые решения</a></li>
             <li><a class="site-footer__link" href="service.html">Сервис и гарантия</a></li>
@@ -75,12 +232,12 @@
           </ul>
         </nav>
         <section>
-          <h3 class="index" style="margin-bottom: 16px;">Контакты</h3>
+          <p class="eyebrow" style="margin-bottom: 12px;">Связь</p>
           <ul class="site-footer__list">
             <li><a class="site-footer__link mono" href="tel:+70000000000">+7 (000) 000-00-00</a></li>
             <li><a class="site-footer__link" href="mailto:info@dynalasers.ru">info@dynalasers.ru</a></li>
           </ul>
-          <button type="button" class="btn-secondary btn-block" style="margin-top: 16px;" data-modal-open="lead-modal" data-intent="demo" data-title="Записаться на тест-драйв">Записаться на тест-драйв</button>
+          <button type="button" class="btn-secondary btn-block" style="margin-top: 12px;" data-modal-open="lead-modal" data-intent="demo" data-title="Записаться на тест-драйв">Записаться на тест-драйв</button>
         </section>
       </div>
       <div class="site-footer__bottom">
@@ -96,33 +253,31 @@
         <h2 id="lead-modal-title" class="modal__title">Запросить КП</h2>
         <button type="button" class="modal__close" data-modal-close aria-label="Закрыть окно">✕</button>
       </div>
-      <div class="modal__body">
-        <form class="form" data-lead-form method="post" novalidate>
-          <input type="hidden" name="intent" value="kp">
-          <div class="field">
-            <label class="field__label" for="lead-name">Имя</label>
-            <input class="input" id="lead-name" name="name" type="text" placeholder="Как к вам обращаться">
-          </div>
-          <div class="field">
-            <label class="field__label" for="lead-phone">Телефон</label>
-            <input class="input" id="lead-phone" name="phone" type="tel" placeholder="+7 900 123-45-67">
-          </div>
-          <div class="field">
-            <label class="field__label" for="lead-model">Модель или отрасль</label>
-            <select class="select" id="lead-model" name="model">
-              <option value="">Выберите вариант</option>
-              <option value="М30">М30 — 800 Вт</option>
-              <option value="М50">М50 — 1200 Вт</option>
-              <option value="М70">М70 — 1800 Вт</option>
-              <option value="D70">D70 — 1800 Вт</option>
-              <option value="Консультация">Нужна консультация</option>
-            </select>
-          </div>
-          <div class="modal__footer">
-            <button type="submit" class="btn-primary">Оставить заявку</button>
-          </div>
-        </form>
-      </div>
+      <form class="form" data-lead-form method="post" novalidate>
+        <input type="hidden" name="intent" value="kp">
+        <div class="field">
+          <label class="field__label" for="lead-name">Имя</label>
+          <input class="input" id="lead-name" name="name" type="text" placeholder="Как к вам обращаться">
+        </div>
+        <div class="field">
+          <label class="field__label" for="lead-phone">Телефон</label>
+          <input class="input" id="lead-phone" name="phone" type="tel" placeholder="+7 900 123-45-67">
+        </div>
+        <div class="field">
+          <label class="field__label" for="lead-model">Модель или отрасль</label>
+          <select class="select" id="lead-model" name="model">
+            <option value="">Выберите вариант</option>
+            <option value="М30">М30 — 800 Вт</option>
+            <option value="М50">М50 — 1200 Вт</option>
+            <option value="М70">М70 — 1800 Вт</option>
+            <option value="D70">D70 — 1800 Вт</option>
+            <option value="Консультация">Нужна консультация</option>
+          </select>
+        </div>
+        <div class="modal__footer">
+          <button type="submit" class="btn-primary">Оставить заявку</button>
+        </div>
+      </form>
     </div>
   </div>
 
