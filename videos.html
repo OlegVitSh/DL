@@ -12,14 +12,17 @@
 <body>
   <div class="utility-bar">
     <div class="container utility-bar__inner">
-      <span>Гарантия 24 месяца · Сервисный центр в РФ · КП за 1 рабочий день</span>
-      <a href="tel:+70000000000" class="mono">+7 (000) 000-00-00</a>
+      <span>Поставка · Инжиниринг · Сервис в РФ</span>
+      <div style="display:flex;gap:18px;align-items:center;">
+        <a href="service.html">Техдокументация</a>
+        <a href="tel:+70000000000" class="mono">+7 (000) 000-00-00</a>
+      </div>
     </div>
   </div>
 
   <header class="site-header">
     <div class="container site-header__inner">
-      <a href="index.html" class="site-footer__brand">DYNALASERS</a>
+      <a href="index.html" class="brand"><span class="brand__mark" aria-hidden="true"></span>DYNALASERS</a>
       <nav class="nav-desktop" aria-label="Основная навигация">
         <a class="nav-link" href="index.html">Главная</a>
         <a class="nav-link" href="catalog.html">Каталог</a>
@@ -44,12 +47,12 @@
   </header>
 
   <main>
-    <section class="section hero">
+    <section class="hero">
       <div class="container">
-        <p class="index" style="margin-bottom: 16px;">01 / Видеоматериалы</p>
-        <h1 class="h1">Демонстрация работы Dynalasers</h1>
-        <p class="text-secondary" style="margin-top: 16px; max-width: 64ch;">
-          Подборка роликов с официального YouTube-канала: сварка нержавейки и алюминия, работа в цеху и режимы без лишней постобработки.
+        <p class="eyebrow" style="margin-bottom: 16px;">05 / Видеоматериалы</p>
+        <h1 class="h1">Демонстрация работы комплексов</h1>
+        <p class="text-secondary" style="margin-top: 18px; max-width: 62ch;">
+          Материалы с YouTube-канала Dynalasers с отложенной загрузкой плеера и фильтрацией по задачам.
         </p>
         <div class="btn-group" style="margin-top: 24px;">
           <a class="btn-hot" href="https://www.youtube.com/channel/UCQlHrLnSVVSp49_KMHfWktg" target="_blank" rel="noopener noreferrer">Открыть YouTube-канал</a>
@@ -58,53 +61,35 @@
       </div>
     </section>
 
-    <section class="section" style="padding-top: 0;">
+    <section class="section section--grid">
       <div class="container">
-        <div class="filter-bar" role="group" aria-label="Фильтр видео">
-          <button type="button" class="filter-btn is-active" data-video-filter="all">Все ролики</button>
-          <button type="button" class="filter-btn" data-video-filter="stainless">Нержавейка</button>
-          <button type="button" class="filter-btn" data-video-filter="aluminum">Алюминий</button>
-          <button type="button" class="filter-btn" data-video-filter="setup">Настройка и сервис</button>
+        <div class="tag-row" role="group" aria-label="Фильтр видео" style="margin-bottom: 24px;">
+          <button type="button" class="btn-primary" data-video-filter="all">Все ролики</button>
+          <button type="button" class="btn-secondary" data-video-filter="stainless">Нержавейка</button>
+          <button type="button" class="btn-secondary" data-video-filter="aluminum">Алюминий</button>
+          <button type="button" class="btn-secondary" data-video-filter="setup">Сервис</button>
         </div>
 
-        <div class="cards-grid cards-grid--3" id="videos-grid">
-          <article class="card" data-category="stainless">
-            <div class="product-card__media" style="position:relative;overflow:hidden;">
-              <button type="button" class="btn-secondary" data-yt-id="" aria-label="Запустить видео: шов по нержавеющей стали">
-                Загрузить плеер (вставьте ID ролика)
-              </button>
-            </div>
-            <span class="badge-power">Нержавейка · M70</span>
-            <h2 class="h3">Линейный шов без сильного побежалого ореола</h2>
-            <p class="text-sm text-secondary">
-              Демонстрация скорости прохода и геометрии соединения на тонколистовом прокате.
-            </p>
+        <div class="grid-3" id="videos-grid">
+          <article class="panel" data-category="stainless">
+            <div class="media-frame"><button type="button" class="btn-secondary" data-yt-id="">Открыть ролик (ID)</button></div>
+            <span class="tag tag--accent">Нержавейка · M70</span>
+            <h2 class="h3">Линейный шов без грубой зачистки</h2>
+            <p class="text-sm text-secondary">Скорость прохода и геометрия соединения на тонколистовом прокате.</p>
           </article>
 
-          <article class="card" data-category="aluminum">
-            <div class="product-card__media" style="position:relative;overflow:hidden;">
-              <button type="button" class="btn-secondary" data-yt-id="" aria-label="Запустить видео: сварка алюминия">
-                Загрузить плеер (вставьте ID ролика)
-              </button>
-            </div>
-            <span class="badge-power">Алюминий · D70</span>
+          <article class="panel" data-category="aluminum">
+            <div class="media-frame"><button type="button" class="btn-secondary" data-yt-id="">Открыть ролик (ID)</button></div>
+            <span class="tag tag--accent">Алюминий · D70</span>
             <h2 class="h3">Работа с алюминиевыми сплавами</h2>
-            <p class="text-sm text-secondary">
-              Стабильность дуги/луча и поведение шва при переходе между деталями разной толщины.
-            </p>
+            <p class="text-sm text-secondary">Поведение шва при переходе между деталями разной толщины.</p>
           </article>
 
-          <article class="card" data-category="setup">
-            <div class="product-card__media" style="position:relative;overflow:hidden;">
-              <button type="button" class="btn-secondary" data-yt-id="" aria-label="Запустить видео: подготовка к работе">
-                Загрузить плеер (вставьте ID ролика)
-              </button>
-            </div>
-            <span class="badge-power">Сервис · Оптика</span>
-            <h2 class="h3">Подготовка пистолета и контроль расходников</h2>
-            <p class="text-sm text-secondary">
-              Базовый чек-лист перед сменой: защитное стекло, сопло, подача газа и безопасность.
-            </p>
+          <article class="panel" data-category="setup">
+            <div class="media-frame"><button type="button" class="btn-secondary" data-yt-id="">Открыть ролик (ID)</button></div>
+            <span class="tag tag--accent">Сервис · Оптика</span>
+            <h2 class="h3">Подготовка пистолета и расходники</h2>
+            <p class="text-sm text-secondary">Контроль защитного стекла, сопла и газовой линии перед сменой.</p>
           </article>
         </div>
       </div>
@@ -113,13 +98,13 @@
 
   <footer class="site-footer">
     <div class="container">
-      <div class="cards-grid cards-grid--3">
+      <div class="grid-3">
         <section>
-          <a href="index.html" class="site-footer__brand">DYNALASERS</a>
-          <p class="text-sm text-secondary" style="margin-top: 12px;">Аппараты 800–1800 Вт, гарантия 24 месяца, сервис в РФ.</p>
+          <a href="index.html" class="brand"><span class="brand__mark" aria-hidden="true"></span>DYNALASERS</a>
+          <p class="text-sm text-secondary" style="margin-top: 12px;">Поставка, внедрение и сервис аппаратов ручной лазерной сварки 800–1800 Вт.</p>
         </section>
         <nav aria-label="Навигация в подвале">
-          <h3 class="index" style="margin-bottom: 16px;">Навигация</h3>
+          <p class="eyebrow" style="margin-bottom: 12px;">Разделы</p>
           <ul class="site-footer__list">
             <li><a class="site-footer__link" href="index.html">Главная</a></li>
             <li><a class="site-footer__link" href="catalog.html">Каталог</a></li>
@@ -130,17 +115,15 @@
           </ul>
         </nav>
         <section>
-          <h3 class="index" style="margin-bottom: 16px;">Контакты</h3>
+          <p class="eyebrow" style="margin-bottom: 12px;">Связь</p>
           <ul class="site-footer__list">
             <li><a class="site-footer__link mono" href="tel:+70000000000">+7 (000) 000-00-00</a></li>
             <li><a class="site-footer__link" href="mailto:info@dynalasers.ru">info@dynalasers.ru</a></li>
           </ul>
-          <button type="button" class="btn-secondary btn-block" style="margin-top: 16px;" data-modal-open="lead-modal" data-intent="demo" data-title="Записаться на тест-драйв">Записаться на тест-драйв</button>
+          <button type="button" class="btn-secondary btn-block" style="margin-top: 12px;" data-modal-open="lead-modal" data-intent="demo" data-title="Записаться на тест-драйв">Записаться на тест-драйв</button>
         </section>
       </div>
-      <div class="site-footer__bottom">
-        <p class="text-sm text-secondary">© 2026 Dynalasers. Все права защищены.</p>
-      </div>
+      <div class="site-footer__bottom"><p class="text-sm text-secondary">© 2026 Dynalasers. Все права защищены.</p></div>
     </div>
   </footer>
 
@@ -151,33 +134,23 @@
         <h2 id="lead-modal-title" class="modal__title">Запросить КП</h2>
         <button type="button" class="modal__close" data-modal-close aria-label="Закрыть окно">✕</button>
       </div>
-      <div class="modal__body">
-        <form class="form" data-lead-form method="post" novalidate>
-          <input type="hidden" name="intent" value="kp">
-          <div class="field">
-            <label class="field__label" for="lead-name">Имя</label>
-            <input class="input" id="lead-name" name="name" type="text" placeholder="Как к вам обращаться">
-          </div>
-          <div class="field">
-            <label class="field__label" for="lead-phone">Телефон</label>
-            <input class="input" id="lead-phone" name="phone" type="tel" placeholder="+7 900 123-45-67">
-          </div>
-          <div class="field">
-            <label class="field__label" for="lead-model">Модель или отрасль</label>
-            <select class="select" id="lead-model" name="model">
-              <option value="">Выберите вариант</option>
-              <option value="М30">М30 — 800 Вт</option>
-              <option value="М50">М50 — 1200 Вт</option>
-              <option value="М70">М70 — 1800 Вт</option>
-              <option value="D70">D70 — 1800 Вт</option>
-              <option value="Консультация">Нужна консультация</option>
-            </select>
-          </div>
-          <div class="modal__footer">
-            <button type="submit" class="btn-primary">Оставить заявку</button>
-          </div>
-        </form>
-      </div>
+      <form class="form" data-lead-form method="post" novalidate>
+        <input type="hidden" name="intent" value="kp">
+        <div class="field"><label class="field__label" for="lead-name">Имя</label><input class="input" id="lead-name" name="name" type="text" placeholder="Как к вам обращаться"></div>
+        <div class="field"><label class="field__label" for="lead-phone">Телефон</label><input class="input" id="lead-phone" name="phone" type="tel" placeholder="+7 900 123-45-67"></div>
+        <div class="field">
+          <label class="field__label" for="lead-model">Модель или отрасль</label>
+          <select class="select" id="lead-model" name="model">
+            <option value="">Выберите вариант</option>
+            <option value="М30">М30 — 800 Вт</option>
+            <option value="М50">М50 — 1200 Вт</option>
+            <option value="М70">М70 — 1800 Вт</option>
+            <option value="D70">D70 — 1800 Вт</option>
+            <option value="Консультация">Нужна консультация</option>
+          </select>
+        </div>
+        <div class="modal__footer"><button type="submit" class="btn-primary">Оставить заявку</button></div>
+      </form>
     </div>
   </div>
 
@@ -185,17 +158,14 @@
   <script>
     (function () {
       var filterBtns = document.querySelectorAll('[data-video-filter]');
-      var cards = document.querySelectorAll('#videos-grid .card');
+      var cards = document.querySelectorAll('#videos-grid .panel');
       filterBtns.forEach(function (btn) {
         btn.addEventListener('click', function () {
           var cat = btn.getAttribute('data-video-filter');
-          filterBtns.forEach(function (b) { b.classList.toggle('is-active', b === btn); });
-          cards.forEach(function (card) {
-            card.hidden = cat !== 'all' && card.getAttribute('data-category') !== cat;
-          });
+          filterBtns.forEach(function (b) { b.className = b === btn ? 'btn-primary' : 'btn-secondary'; });
+          cards.forEach(function (card) { card.hidden = cat !== 'all' && card.getAttribute('data-category') !== cat; });
         });
       });
-
       document.querySelectorAll('[data-yt-id]').forEach(function (btn) {
         btn.addEventListener('click', function () {
           var id = (btn.getAttribute('data-yt-id') || '').trim();
@@ -210,7 +180,6 @@
           iframe.style.width = '100%';
           iframe.style.height = '100%';
           iframe.style.border = '0';
-          iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
           iframe.allowFullscreen = true;
           box.innerHTML = '';
           box.appendChild(iframe);
