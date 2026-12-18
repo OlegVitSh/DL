@@ -12,14 +12,17 @@
 <body>
   <div class="utility-bar">
     <div class="container utility-bar__inner">
-      <span>Гарантия 24 месяца · Сервисный центр в РФ · КП за 1 рабочий день</span>
-      <a href="tel:+70000000000" class="mono">+7 (000) 000-00-00</a>
+      <span>Поставка · Инжиниринг · Сервис в РФ</span>
+      <div style="display:flex;gap:18px;align-items:center;">
+        <a href="service.html">Техдокументация</a>
+        <a href="tel:+70000000000" class="mono">+7 (000) 000-00-00</a>
+      </div>
     </div>
   </div>
 
   <header class="site-header">
     <div class="container site-header__inner">
-      <a href="index.html" class="site-footer__brand">DYNALASERS</a>
+      <a href="index.html" class="brand"><span class="brand__mark" aria-hidden="true"></span>DYNALASERS</a>
       <nav class="nav-desktop" aria-label="Основная навигация">
         <a class="nav-link" href="index.html">Главная</a>
         <a class="nav-link" href="catalog.html">Каталог</a>
@@ -44,35 +47,26 @@
   </header>
 
   <main>
-    <section class="section hero">
+    <section class="hero">
       <div class="container">
-        <p class="index" style="margin-bottom: 16px;">01 / Контакты</p>
+        <p class="eyebrow" style="margin-bottom: 16px;">06 / Контакты</p>
         <h1 class="h1">Связь, КП и тест-драйв</h1>
-        <p class="text-secondary" style="margin-top: 16px; max-width: 62ch;">
-          Отправьте задачу на подбор аппарата Dynalasers, согласуйте сварку ваших образцов или свяжитесь с сервисным отделом.
+        <p class="text-secondary" style="margin-top: 18px; max-width: 62ch;">
+          Отправьте запрос на подбор модели, согласуйте сварку образцов или свяжитесь с сервисным отделом.
         </p>
       </div>
     </section>
 
-    <section class="section" style="padding-top: 0;">
+    <section class="section section--grid">
       <div class="container">
-        <div class="cards-grid cards-grid--2">
-          <div class="card">
-            <span class="badge-power">Заявка</span>
+        <div class="grid-2">
+          <div class="panel">
+            <span class="tag tag--accent">Заявка</span>
             <h2 class="h3">Запросить коммерческое предложение</h2>
-            <p class="text-sm text-secondary">
-              Укажите имя, телефон и интересующую модель. Подготовим КП за 1 рабочий день.
-            </p>
             <form class="form" data-lead-form method="post" novalidate>
               <input type="hidden" name="intent" value="kp">
-              <div class="field">
-                <label class="field__label" for="contact-name">Имя</label>
-                <input class="input" id="contact-name" name="name" type="text" placeholder="Как к вам обращаться">
-              </div>
-              <div class="field">
-                <label class="field__label" for="contact-phone">Телефон</label>
-                <input class="input" id="contact-phone" name="phone" type="tel" placeholder="+7 900 123-45-67">
-              </div>
+              <div class="field"><label class="field__label" for="contact-name">Имя</label><input class="input" id="contact-name" name="name" type="text" placeholder="Как к вам обращаться"></div>
+              <div class="field"><label class="field__label" for="contact-phone">Телефон</label><input class="input" id="contact-phone" name="phone" type="tel" placeholder="+7 900 123-45-67"></div>
               <div class="field">
                 <label class="field__label" for="contact-model">Модель или отрасль</label>
                 <select class="select" id="contact-model" name="model">
@@ -88,34 +82,18 @@
             </form>
           </div>
 
-          <div class="card">
-            <span class="badge-power">Реквизиты и каналы</span>
+          <div class="panel panel--featured">
+            <span class="tag">Реквизиты и каналы</span>
             <h2 class="h3">Отдел продаж и сервис</h2>
-            <dl class="product-card__params">
-              <div class="product-card__param">
-                <dt>Телефон</dt>
-                <dd><a href="tel:+70000000000">+7 (000) 000-00-00</a></dd>
-              </div>
-              <div class="product-card__param">
-                <dt>E-mail</dt>
-                <dd><a href="mailto:info@dynalasers.ru">info@dynalasers.ru</a></dd>
-              </div>
-              <div class="product-card__param">
-                <dt>Режим работы</dt>
-                <dd>Пн–Пт, 09:00–18:00</dd>
-              </div>
-              <div class="product-card__param">
-                <dt>Демозал / склад</dt>
-                <dd>Укажите адрес площадки</dd>
-              </div>
+            <dl class="spec-list">
+              <div class="spec-list__row"><dt>Телефон</dt><dd><a href="tel:+70000000000">+7 (000) 000-00-00</a></dd></div>
+              <div class="spec-list__row"><dt>E-mail</dt><dd><a href="mailto:info@dynalasers.ru">info@dynalasers.ru</a></dd></div>
+              <div class="spec-list__row"><dt>Режим работы</dt><dd>Пн–Пт, 09:00–18:00</dd></div>
+              <div class="spec-list__row"><dt>Демозал / склад</dt><dd>Укажите адрес площадки</dd></div>
             </dl>
-            <div class="product-card__footer">
-              <button type="button" class="btn-primary btn-block" data-modal-open="lead-modal" data-intent="demo" data-title="Записаться на тест-драйв">
-                Записаться на тест-драйв
-              </button>
-              <a class="btn-secondary btn-block" href="https://www.youtube.com/channel/UCQlHrLnSVVSp49_KMHfWktg" target="_blank" rel="noopener noreferrer">
-                YouTube-канал Dynalasers
-              </a>
+            <div class="panel__footer">
+              <button type="button" class="btn-primary btn-block" data-modal-open="lead-modal" data-intent="demo" data-title="Записаться на тест-драйв">Записаться на тест-драйв</button>
+              <a class="btn-secondary btn-block" href="https://www.youtube.com/channel/UCQlHrLnSVVSp49_KMHfWktg" target="_blank" rel="noopener noreferrer">YouTube-канал Dynalasers</a>
             </div>
           </div>
         </div>
@@ -125,13 +103,13 @@
 
   <footer class="site-footer">
     <div class="container">
-      <div class="cards-grid cards-grid--3">
+      <div class="grid-3">
         <section>
-          <a href="index.html" class="site-footer__brand">DYNALASERS</a>
-          <p class="text-sm text-secondary" style="margin-top: 12px;">Аппараты 800–1800 Вт, гарантия 24 месяца, сервис в РФ.</p>
+          <a href="index.html" class="brand"><span class="brand__mark" aria-hidden="true"></span>DYNALASERS</a>
+          <p class="text-sm text-secondary" style="margin-top: 12px;">Поставка, внедрение и сервис аппаратов ручной лазерной сварки 800–1800 Вт.</p>
         </section>
         <nav aria-label="Навигация в подвале">
-          <h3 class="index" style="margin-bottom: 16px;">Навигация</h3>
+          <p class="eyebrow" style="margin-bottom: 12px;">Разделы</p>
           <ul class="site-footer__list">
             <li><a class="site-footer__link" href="index.html">Главная</a></li>
             <li><a class="site-footer__link" href="catalog.html">Каталог</a></li>
@@ -142,17 +120,15 @@
           </ul>
         </nav>
         <section>
-          <h3 class="index" style="margin-bottom: 16px;">Контакты</h3>
+          <p class="eyebrow" style="margin-bottom: 12px;">Связь</p>
           <ul class="site-footer__list">
             <li><a class="site-footer__link mono" href="tel:+70000000000">+7 (000) 000-00-00</a></li>
             <li><a class="site-footer__link" href="mailto:info@dynalasers.ru">info@dynalasers.ru</a></li>
           </ul>
-          <button type="button" class="btn-secondary btn-block" style="margin-top: 16px;" data-modal-open="lead-modal" data-intent="demo" data-title="Записаться на тест-драйв">Записаться на тест-драйв</button>
+          <button type="button" class="btn-secondary btn-block" style="margin-top: 12px;" data-modal-open="lead-modal" data-intent="demo" data-title="Записаться на тест-драйв">Записаться на тест-драйв</button>
         </section>
       </div>
-      <div class="site-footer__bottom">
-        <p class="text-sm text-secondary">© 2026 Dynalasers. Все права защищены.</p>
-      </div>
+      <div class="site-footer__bottom"><p class="text-sm text-secondary">© 2026 Dynalasers. Все права защищены.</p></div>
     </div>
   </footer>
 
@@ -163,9 +139,26 @@
         <h2 id="lead-modal-title" class="modal__title">Запросить КП</h2>
         <button type="button" class="modal__close" data-modal-close aria-label="Закрыть окно">✕</button>
       </div>
-      <div class="modal__body">
-        <form class="form" data-lead-form method="post" novalidate>
-          <input type="hidden" name="intent" value="kp">
-          <div class="field">
-            <label class="field__label" for="lead-name">Имя</label>
-            <input class="input" id="lead-name" name="name" type="text" placeholder
+      <form class="form" data-lead-form method="post" novalidate>
+        <input type="hidden" name="intent" value="kp">
+        <div class="field"><label class="field__label" for="lead-name">Имя</label><input class="input" id="lead-name" name="name" type="text" placeholder="Как к вам обращаться"></div>
+        <div class="field"><label class="field__label" for="lead-phone">Телефон</label><input class="input" id="lead-phone" name="phone" type="tel" placeholder="+7 900 123-45-67"></div>
+        <div class="field">
+          <label class="field__label" for="lead-model">Модель или отрасль</label>
+          <select class="select" id="lead-model" name="model">
+            <option value="">Выберите вариант</option>
+            <option value="М30">М30 — 800 Вт</option>
+            <option value="М50">М50 — 1200 Вт</option>
+            <option value="М70">М70 — 1800 Вт</option>
+            <option value="D70">D70 — 1800 Вт</option>
+            <option value="Консультация">Нужна консультация</option>
+          </select>
+        </div>
+        <div class="modal__footer"><button type="submit" class="btn-primary">Оставить заявку</button></div>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>
