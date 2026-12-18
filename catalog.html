@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Каталог аппаратов ручной лазерной сварки — Dynalasers</title>
+  <title>Каталог аппаратов Dynalasers — производственная линейка</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap&subset=cyrillic" rel="stylesheet">
@@ -12,14 +12,17 @@
 <body>
   <div class="utility-bar">
     <div class="container utility-bar__inner">
-      <span>Гарантия 24 месяца · Сервисный центр в РФ · КП за 1 рабочий день</span>
-      <a href="tel:+70000000000" class="mono">+7 (000) 000-00-00</a>
+      <span>Поставка · Инжиниринг · Сервис в РФ</span>
+      <div style="display:flex;gap:18px;align-items:center;">
+        <a href="service.html">Техдокументация</a>
+        <a href="tel:+70000000000" class="mono">+7 (000) 000-00-00</a>
+      </div>
     </div>
   </div>
 
   <header class="site-header">
     <div class="container site-header__inner">
-      <a href="index.html" class="site-footer__brand">DYNALASERS</a>
+      <a href="index.html" class="brand"><span class="brand__mark" aria-hidden="true"></span>DYNALASERS</a>
       <nav class="nav-desktop" aria-label="Основная навигация">
         <a class="nav-link" href="index.html">Главная</a>
         <a class="nav-link" href="catalog.html">Каталог</a>
@@ -44,175 +47,110 @@
   </header>
 
   <main>
-    <section class="section hero">
+    <section class="hero">
       <div class="container">
-        <p class="index" style="margin-bottom: 16px;">01 / Каталог</p>
-        <h1 class="h1">Аппараты Dynalasers</h1>
-        <p class="text-secondary" style="margin-top: 16px; max-width: 60ch;">
-          Подберите модель под толщину металла и режим работы производства. КП с точной комплектацией готовим за 1 рабочий день.
+        <p class="eyebrow" style="margin-bottom: 16px;">02 / Каталог оборудования</p>
+        <h1 class="h1">Линейка комплексов Dynalasers</h1>
+        <p class="text-secondary" style="margin-top: 18px; max-width: 62ch;">
+          Фильтрация по мощности, сравнение конфигураций и расчёт КП за 1 рабочий день с учётом задач вашего участка.
         </p>
       </div>
     </section>
 
-    <section class="section" style="padding-top: 0;">
+    <section class="section section--grid">
       <div class="container">
-        <div class="filter-bar" role="group" aria-label="Фильтр по мощности">
-          <button type="button" class="filter-btn is-active" data-filter="all">Все модели (4)</button>
-          <button type="button" class="filter-btn" data-filter="800">800 Вт</button>
-          <button type="button" class="filter-btn" data-filter="1200">1200 Вт</button>
-          <button type="button" class="filter-btn" data-filter="1800">1800 Вт</button>
+        <div class="tag-row" role="group" aria-label="Фильтр по мощности" style="margin-bottom: 24px;">
+          <button type="button" class="btn-primary" data-filter="all">Все модели (4)</button>
+          <button type="button" class="btn-secondary" data-filter="800">800 Вт</button>
+          <button type="button" class="btn-secondary" data-filter="1200">1200 Вт</button>
+          <button type="button" class="btn-secondary" data-filter="1800">1800 Вт</button>
         </div>
 
-        <div class="cards-grid--2 cards-grid--4" id="catalog-grid">
-          <article class="card" data-power="800">
-            <div class="product-card__media">Фото М30 (assets/img/m30.jpg)</div>
-            <div class="product-card__tags">
-              <span class="badge-power">800 Вт</span>
-              <span class="badge-stock">В наличии</span>
-            </div>
-            <div>
-              <h2 class="h3">Dynalasers M30</h2>
-              <p class="text-sm text-secondary" style="margin-top: 6px;">Для тонколистового металла и выездных работ.</p>
-            </div>
-            <dl class="product-card__params">
-              <div class="product-card__param"><dt>Охлаждение</dt><dd>Воздушное</dd></div>
-              <div class="product-card__param"><dt>Назначение</dt><dd>Нержавейка, сталь</dd></div>
-              <div class="product-card__param"><dt>Гарантия</dt><dd>24 мес.</dd></div>
+        <div class="grid-4" id="catalog-grid">
+          <article class="panel" data-power="800">
+            <div class="media-frame"><span class="media-frame__tag">M30 · 800 Вт</span></div>
+            <div class="tag-row"><span class="tag tag--hot">В наличии</span><span class="tag">Воздушное</span></div>
+            <h2 class="h3">Dynalasers M30</h2>
+            <p class="text-sm text-secondary">Тонколистовой металл и выездные монтажные задачи.</p>
+            <dl class="spec-list">
+              <div class="spec-list__row"><dt>Охлаждение</dt><dd>Воздушное</dd></div>
+              <div class="spec-list__row"><dt>Гарантия</dt><dd>24 мес.</dd></div>
             </dl>
-            <div class="product-card__footer">
-              <button type="button" class="btn-primary btn-block" data-modal-open="lead-modal" data-intent="kp" data-title="Запросить КП на М30">Запросить КП</button>
+            <div class="panel__footer">
+              <button type="button" class="btn-primary btn-block" data-modal-open="lead-modal" data-intent="kp" data-title="КП на M30">Запросить КП</button>
             </div>
           </article>
 
-          <article class="card" data-power="1200">
-            <div class="product-card__media">Фото М50 (assets/img/m50.jpg)</div>
-            <div class="product-card__tags">
-              <span class="badge-power">1200 Вт</span>
-              <span class="badge-stock">В наличии</span>
-            </div>
-            <div>
-              <h2 class="h3">Dynalasers M50</h2>
-              <p class="text-sm text-secondary" style="margin-top: 6px;">Универсальное решение для цеха и монтажа.</p>
-            </div>
-            <dl class="product-card__params">
-              <div class="product-card__param"><dt>Охлаждение</dt><dd>Воздушное</dd></div>
-              <div class="product-card__param"><dt>Назначение</dt><dd>Сталь, алюминий</dd></div>
-              <div class="product-card__param"><dt>Гарантия</dt><dd>24 мес.</dd></div>
+          <article class="panel" data-power="1200">
+            <div class="media-frame"><span class="media-frame__tag">M50 · 1200 Вт</span></div>
+            <div class="tag-row"><span class="tag tag--hot">В наличии</span><span class="tag">Воздушное</span></div>
+            <h2 class="h3">Dynalasers M50</h2>
+            <p class="text-sm text-secondary">Универсальная конфигурация для цеха и ремонта.</p>
+            <dl class="spec-list">
+              <div class="spec-list__row"><dt>Охлаждение</dt><dd>Воздушное</dd></div>
+              <div class="spec-list__row"><dt>Гарантия</dt><dd>24 мес.</dd></div>
             </dl>
-            <div class="product-card__footer">
-              <button type="button" class="btn-primary btn-block" data-modal-open="lead-modal" data-intent="kp" data-title="Запросить КП на М50">Запросить КП</button>
+            <div class="panel__footer">
+              <button type="button" class="btn-primary btn-block" data-modal-open="lead-modal" data-intent="kp" data-title="КП на M50">Запросить КП</button>
             </div>
           </article>
 
-          <article class="card" data-power="1800" style="border-color: var(--accent-primary-hover);">
-            <div class="product-card__media">Фото М70 (assets/img/m70.jpg)</div>
-            <div class="product-card__tags">
-              <span class="badge-power">1800 Вт</span>
-              <span class="badge-hit">Хит</span>
-            </div>
-            <div>
-              <h2 class="h3">Dynalasers M70</h2>
-              <p class="text-sm text-secondary" style="margin-top: 6px;">Высокая производительность для серийной сварки.</p>
-            </div>
-            <dl class="product-card__params">
-              <div class="product-card__param"><dt>Охлаждение</dt><dd>Воздушное</dd></div>
-              <div class="product-card__param"><dt>Режимы</dt><dd>Сварка / резка / чистка</dd></div>
-              <div class="product-card__param"><dt>Гарантия</dt><dd>24 мес.</dd></div>
+          <article class="panel panel--featured" data-power="1800">
+            <div class="media-frame"><span class="media-frame__tag">M70 · 1800 Вт</span></div>
+            <div class="tag-row"><span class="tag tag--accent">Хит внедрения</span><span class="tag">Воздушное</span></div>
+            <h2 class="h3">Dynalasers M70</h2>
+            <p class="text-sm text-secondary">Основной выбор для серийной сварки и плотной загрузки.</p>
+            <dl class="spec-list">
+              <div class="spec-list__row"><dt>Режимы</dt><dd>Сварка / чистка</dd></div>
+              <div class="spec-list__row"><dt>Гарантия</dt><dd>24 мес.</dd></div>
             </dl>
-            <div class="product-card__footer">
-              <button type="button" class="btn-hot btn-block" data-modal-open="lead-modal" data-intent="kp" data-title="Запросить КП на М70">Запросить КП</button>
+            <div class="panel__footer">
+              <button type="button" class="btn-hot btn-block" data-modal-open="lead-modal" data-intent="kp" data-title="КП на M70">Запросить КП</button>
             </div>
           </article>
 
-          <article class="card" data-power="1800">
-            <div class="product-card__media">Фото D70 (assets/img/d70.jpg)</div>
-            <div class="product-card__tags">
-              <span class="badge-power">1800 Вт · Turbo</span>
-              <span class="badge-stock">В наличии</span>
-            </div>
-            <div>
-              <h2 class="h3">Dynalasers D70</h2>
-              <p class="text-sm text-secondary" style="margin-top: 6px;">Сдвоенная система и турбо-режим для нагрузок.</p>
-            </div>
-            <dl class="product-card__params">
-              <div class="product-card__param"><dt>Охлаждение</dt><dd>Воздушное</dd></div>
-              <div class="product-card__param"><dt>Особенность</dt><dd>Турбо-режим</dd></div>
-              <div class="product-card__param"><dt>Гарантия</dt><dd>24 мес.</dd></div>
+          <article class="panel" data-power="1800">
+            <div class="media-frame"><span class="media-frame__tag">D70 · Turbo</span></div>
+            <div class="tag-row"><span class="tag tag--hot">В наличии</span><span class="tag">1800 Вт</span></div>
+            <h2 class="h3">Dynalasers D70</h2>
+            <p class="text-sm text-secondary">Сдвоенная архитектура и турбо-режим для нагрузок.</p>
+            <dl class="spec-list">
+              <div class="spec-list__row"><dt>Особенность</dt><dd>Turbo</dd></div>
+              <div class="spec-list__row"><dt>Гарантия</dt><dd>24 мес.</dd></div>
             </dl>
-            <div class="product-card__footer">
-              <button type="button" class="btn-primary btn-block" data-modal-open="lead-modal" data-intent="kp" data-title="Запросить КП на D70">Запросить КП</button>
+            <div class="panel__footer">
+              <button type="button" class="btn-primary btn-block" data-modal-open="lead-modal" data-intent="kp" data-title="КП на D70">Запросить КП</button>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section" style="background: var(--bg-secondary); border-top: 1px solid var(--border-subtle);">
+    <section class="section section--alt">
       <div class="container">
         <div class="section__head">
-          <p class="index" style="margin-bottom: 12px;">02 / Сравнение</p>
-          <h2 class="h2 h2--marker">Сравнение моделей</h2>
+          <p class="eyebrow">Сводная таблица</p>
+          <h2 class="h2">Сравнение моделей</h2>
         </div>
-
-        <div class="table-scroll">
-          <table class="spec-table">
-            <thead>
-              <tr>
-                <th scope="col">Параметр</th>
-                <th scope="col">M30</th>
-                <th scope="col">M50</th>
-                <th scope="col" class="is-recommended">M70 <span class="badge-hit" style="margin-left:6px;">Хит</span></th>
-                <th scope="col">D70</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr class="group-row"><th colspan="5">Мощность и режимы</th></tr>
-              <tr>
-                <th scope="row">Номинальная мощность</th>
-                <td>800 Вт</td>
-                <td>1200 Вт</td>
-                <td class="is-recommended">1800 Вт</td>
-                <td>1800 Вт (Turbo)</td>
-              </tr>
-              <tr>
-                <th scope="row">Охлаждение</th>
-                <td>Воздушное</td>
-                <td>Воздушное</td>
-                <td class="is-recommended">Воздушное</td>
-                <td>Воздушное</td>
-              </tr>
-              <tr class="group-row"><th colspan="5">Условия поставки</th></tr>
-              <tr>
-                <th scope="row">Обучение операторов</th>
-                <td>Включено</td>
-                <td>Включено</td>
-                <td class="is-recommended">Включено</td>
-                <td>Включено</td>
-              </tr>
-              <tr>
-                <th scope="row">Гарантия в РФ</th>
-                <td>24 мес.</td>
-                <td>24 мес.</td>
-                <td class="is-recommended">24 мес.</td>
-                <td>24 мес.</td>
-              </tr>
-            </tbody>
-          </table>
+        <div class="grid-4">
+          <div class="panel"><h3 class="h3">M30</h3><dl class="spec-list"><div class="spec-list__row"><dt>Мощность</dt><dd>800 Вт</dd></div><div class="spec-list__row"><dt>Обучение</dt><dd>Включено</dd></div></dl></div>
+          <div class="panel"><h3 class="h3">M50</h3><dl class="spec-list"><div class="spec-list__row"><dt>Мощность</dt><dd>1200 Вт</dd></div><div class="spec-list__row"><dt>Обучение</dt><dd>Включено</dd></div></dl></div>
+          <div class="panel panel--featured"><h3 class="h3">M70 · Хит</h3><dl class="spec-list"><div class="spec-list__row"><dt>Мощность</dt><dd>1800 Вт</dd></div><div class="spec-list__row"><dt>Обучение</dt><dd>Включено</dd></div></dl></div>
+          <div class="panel"><h3 class="h3">D70</h3><dl class="spec-list"><div class="spec-list__row"><dt>Мощность</dt><dd>1800 Вт Turbo</dd></div><div class="spec-list__row"><dt>Обучение</dt><dd>Включено</dd></div></dl></div>
         </div>
-        <p class="table-hint">← Пролистайте таблицу вправо →</p>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container">
-      <div class="cards-grid cards-grid--3">
+      <div class="grid-3">
         <section>
-          <a href="index.html" class="site-footer__brand">DYNALASERS</a>
-          <p class="text-sm text-secondary" style="margin-top: 12px;">Аппараты 800–1800 Вт, гарантия 24 месяца, сервис в РФ.</p>
+          <a href="index.html" class="brand"><span class="brand__mark" aria-hidden="true"></span>DYNALASERS</a>
+          <p class="text-sm text-secondary" style="margin-top: 12px;">Поставка, внедрение и сервис аппаратов ручной лазерной сварки 800–1800 Вт.</p>
         </section>
         <nav aria-label="Навигация в подвале">
-          <h3 class="index" style="margin-bottom: 16px;">Навигация</h3>
+          <p class="eyebrow" style="margin-bottom: 12px;">Разделы</p>
           <ul class="site-footer__list">
             <li><a class="site-footer__link" href="index.html">Главная</a></li>
             <li><a class="site-footer__link" href="catalog.html">Каталог</a></li>
@@ -223,17 +161,15 @@
           </ul>
         </nav>
         <section>
-          <h3 class="index" style="margin-bottom: 16px;">Контакты</h3>
+          <p class="eyebrow" style="margin-bottom: 12px;">Связь</p>
           <ul class="site-footer__list">
             <li><a class="site-footer__link mono" href="tel:+70000000000">+7 (000) 000-00-00</a></li>
             <li><a class="site-footer__link" href="mailto:info@dynalasers.ru">info@dynalasers.ru</a></li>
           </ul>
-          <button type="button" class="btn-secondary btn-block" style="margin-top: 16px;" data-modal-open="lead-modal" data-intent="demo" data-title="Записаться на тест-драйв">Записаться на тест-драйв</button>
+          <button type="button" class="btn-secondary btn-block" style="margin-top: 12px;" data-modal-open="lead-modal" data-intent="demo" data-title="Записаться на тест-драйв">Записаться на тест-драйв</button>
         </section>
       </div>
-      <div class="site-footer__bottom">
-        <p class="text-sm text-secondary">© 2026 Dynalasers. Все права защищены.</p>
-      </div>
+      <div class="site-footer__bottom"><p class="text-sm text-secondary">© 2026 Dynalasers. Все права защищены.</p></div>
     </div>
   </footer>
 
@@ -244,33 +180,23 @@
         <h2 id="lead-modal-title" class="modal__title">Запросить КП</h2>
         <button type="button" class="modal__close" data-modal-close aria-label="Закрыть окно">✕</button>
       </div>
-      <div class="modal__body">
-        <form class="form" data-lead-form method="post" novalidate>
-          <input type="hidden" name="intent" value="kp">
-          <div class="field">
-            <label class="field__label" for="lead-name">Имя</label>
-            <input class="input" id="lead-name" name="name" type="text" placeholder="Как к вам обращаться">
-          </div>
-          <div class="field">
-            <label class="field__label" for="lead-phone">Телефон</label>
-            <input class="input" id="lead-phone" name="phone" type="tel" placeholder="+7 900 123-45-67">
-          </div>
-          <div class="field">
-            <label class="field__label" for="lead-model">Модель или отрасль</label>
-            <select class="select" id="lead-model" name="model">
-              <option value="">Выберите вариант</option>
-              <option value="М30">М30 — 800 Вт</option>
-              <option value="М50">М50 — 1200 Вт</option>
-              <option value="М70">М70 — 1800 Вт</option>
-              <option value="D70">D70 — 1800 Вт</option>
-              <option value="Консультация">Нужна консультация</option>
-            </select>
-          </div>
-          <div class="modal__footer">
-            <button type="submit" class="btn-primary">Оставить заявку</button>
-          </div>
-        </form>
-      </div>
+      <form class="form" data-lead-form method="post" novalidate>
+        <input type="hidden" name="intent" value="kp">
+        <div class="field"><label class="field__label" for="lead-name">Имя</label><input class="input" id="lead-name" name="name" type="text" placeholder="Как к вам обращаться"></div>
+        <div class="field"><label class="field__label" for="lead-phone">Телефон</label><input class="input" id="lead-phone" name="phone" type="tel" placeholder="+7 900 123-45-67"></div>
+        <div class="field">
+          <label class="field__label" for="lead-model">Модель или отрасль</label>
+          <select class="select" id="lead-model" name="model">
+            <option value="">Выберите вариант</option>
+            <option value="М30">М30 — 800 Вт</option>
+            <option value="М50">М50 — 1200 Вт</option>
+            <option value="М70">М70 — 1800 Вт</option>
+            <option value="D70">D70 — 1800 Вт</option>
+            <option value="Консультация">Нужна консультация</option>
+          </select>
+        </div>
+        <div class="modal__footer"><button type="submit" class="btn-primary">Оставить заявку</button></div>
+      </form>
     </div>
   </div>
 
@@ -278,11 +204,14 @@
   <script>
     (function () {
       var btns = document.querySelectorAll('[data-filter]');
-      var cards = document.querySelectorAll('#catalog-grid .card');
+      var cards = document.querySelectorAll('#catalog-grid .panel');
       btns.forEach(function (btn) {
         btn.addEventListener('click', function () {
           var val = btn.getAttribute('data-filter');
-          btns.forEach(function (b) { b.classList.toggle('is-active', b === btn); });
+          btns.forEach(function (b) {
+            var active = b === btn;
+            b.className = active ? 'btn-primary' : 'btn-secondary';
+          });
           cards.forEach(function (card) {
             card.hidden = val !== 'all' && card.getAttribute('data-power') !== val;
           });
