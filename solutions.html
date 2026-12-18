@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Внедрение и отраслевые решения — Dynalasers</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap&subset=cyrillic" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="utility-bar">
+    <div class="container utility-bar__inner">
+      <span>Гарантия 24 месяца · Сервисный центр в РФ · КП за 1 рабочий день</span>
+      <a href="tel:+70000000000" class="mono">+7 (000) 000-00-00</a>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="index.html" class="site-footer__brand">DYNALASERS</a>
+      <nav class="nav-desktop" aria-label="Основная навигация">
+        <a class="nav-link" href="index.html">Главная</a>
+        <a class="nav-link" href="catalog.html">Каталог</a>
+        <a class="nav-link" href="solutions.html">Решения</a>
+        <a class="nav-link" href="service.html">Сервис</a>
+        <a class="nav-link" href="videos.html">Видео</a>
+        <a class="nav-link" href="contacts.html">Контакты</a>
+        <button type="button" class="btn-primary" data-modal-open="lead-modal" data-intent="kp" data-title="Запросить КП">Запросить КП</button>
+      </nav>
+      <button type="button" class="nav-toggle" data-nav-toggle aria-controls="nav-panel" aria-expanded="false" aria-label="Меню">☰</button>
+    </div>
+
+    <nav id="nav-panel" class="nav-panel" data-nav-panel hidden aria-label="Мобильная навигация">
+      <a class="nav-link" href="index.html">Главная</a>
+      <a class="nav-link" href="catalog.html">Каталог</a>
+      <a class="nav-link" href="solutions.html">Решения</a>
+      <a class="nav-link" href="service.html">Сервис</a>
+      <a class="nav-link" href="videos.html">Видео</a>
+      <a class="nav-link" href="contacts.html">Контакты</a>
+      <button type="button" class="btn-primary btn-block" data-modal-open="lead-modal" data-intent="kp" data-title="Запросить КП">Запросить КП</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section hero">
+      <div class="container">
+        <p class="index" style="margin-bottom: 16px;">01 / Внедрение</p>
+        <h1 class="h1">Отраслевые решения</h1>
+        <p class="text-secondary" style="margin-top: 16px; max-width: 62ch;">
+          Подбираем конфигурацию Dynalasers под конкретный техпроцесс: от тонколистовой нержавейки до серийных металлоконструкций.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 0;">
+      <div class="container">
+        <div class="cards-grid cards-grid--3">
+          <article class="card">
+            <span class="badge-power">01 / Пищевое и мед.</span>
+            <h2 class="h3">Нержавеющая сталь</h2>
+            <p class="text-sm text-secondary">
+              Аккуратный шов с минимальной зачисткой и малым тепловложением. Подходит для ёмкостей, кожухов и трубопроводов.
+            </p>
+            <div class="product-card__footer">
+              <button type="button" class="btn-secondary btn-block" data-modal-open="lead-modal" data-intent="kp" data-title="КП для пищевого производства">Подобрать аппарат</button>
+            </div>
+          </article>
+
+          <article class="card">
+            <span class="badge-power">02 / ОВК и фасады</span>
+            <h2 class="h3">Вентиляция и металлокассеты</h2>
+            <p class="text-sm text-secondary">
+              Высокая скорость сборки коробов и оцинкованных элементов без коробления геометрии.
+            </p>
+            <div class="product-card__footer">
+              <button type="button" class="btn-secondary btn-block" data-modal-open="lead-modal" data-intent="kp" data-title="КП для ОВК и фасадов">Подобрать аппарат</button>
+            </div>
+          </article>
+
+          <article class="card">
+            <span class="badge-power">03 / Машиностроение</span>
+            <h2 class="h3">Алюминий и спецсплавы</h2>
+            <p class="text-sm text-secondary">
+              Стабильный провар и быстрый ввод операторов в работу без многолетнего опыта аргонодуговой сварки.
+            </p>
+            <div class="product-card__footer">
+              <button type="button" class="btn-secondary btn-block" data-modal-open="lead-modal" data-intent="kp" data-title="КП для машиностроения">Подобрать аппарат</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="background: var(--bg-secondary); border-top: 1px solid var(--border-subtle);">
+      <div class="container">
+        <div class="section__head">
+          <p class="index" style="margin-bottom: 12px;">02 / Ориентир</p>
+          <h2 class="h2 h2--marker">Калькулятор экономии на ФОТ и зачистке</h2>
+        </div>
+
+        <div class="cards-grid cards-grid--2">
+          <form class="card form" id="roi-form">
+            <div class="field">
+              <label class="field__label" for="roi-welders">Количество сварщиков в смене</label>
+              <input class="input mono" id="roi-welders" type="number" min="1" max="50" value="2">
+            </div>
+            <div class="field">
+              <label class="field__label" for="roi-salary">Средняя зарплата сварщика (₽/мес)</label>
+              <input class="input mono" id="roi-salary" type="number" min="30000" max="500000" step="5000" value="130000">
+            </div>
+            <div class="field">
+              <label class="field__label" for="roi-gain">Прирост производительности / экономия на постобработке (%)</label>
+              <input class="input mono" id="roi-gain" type="number" min="10" max="80" step="5" value="35">
+            </div>
+            <button type="submit" class="btn-hot btn-block">Пересчитать экономию</button>
+          </form>
+
+          <div class="card">
+            <span class="badge-power">Оценка эффекта</span>
+            <h3 class="h3">Расчётный экономический эффект</h3>
+            <dl class="product-card__params">
+              <div class="product-card__param">
+                <dt>ФОТ смены в месяц</dt>
+                <dd id="roi-payroll">260 000 ₽</dd>
+              </div>
+              <div class="product-card__param">
+                <dt>Оценка экономии в месяц</dt>
+                <dd id="roi-monthly" style="color: var(--accent-glow);">91 000 ₽</dd>
+              </div>
+              <div class="product-card__param">
+                <dt>Оценка экономии за год</dt>
+                <dd id="roi-yearly">1 092 000 ₽</dd>
+              </div>
+            </dl>
+            <p class="text-sm text-secondary">
+              Расчёт ориентировочный. Точную окупаемость считаем под ваш чертёж, толщину металла и загрузку.
+            </p>
+            <div class="product-card__footer">
+              <button type="button" class="btn-primary btn-block" data-modal-open="lead-modal" data-intent="kp" data-title="Запросить расчёт окупаемости и КП">Запросить точный расчёт</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="border-top: 1px solid var(--border-subtle);">
+      <div class="container">
+        <div class="section__head">
+          <p class="index" style="margin-bottom: 12px;">03 / Сравнение</p>
+          <h2 class="h2 h2--marker">Лазерная сварка vs TIG / MIG</h2>
+        </div>
+
+        <div class="table-scroll">
+          <table class="spec-table">
+            <thead>
+              <tr>
+                <th scope="col">Критерий</th>
+                <th scope="col">TIG / MIG</th>
+                <th scope="col" class="is-recommended">Dynalasers</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Скорость сварки</th>
+                <td>Базовая</td>
+                <td class="is-recommended" style="color: var(--accent-glow);">В разы выше на типовых швах</td>
+              </tr>
+              <tr>
+                <th scope="row">Зачистка и шлифовка</th>
+                <td>Часто обязательна</td>
+                <td class="is-recommended" style="color: var(--accent-glow);">Минимальная или не требуется</td>
+              </tr>
+              <tr>
+                <th scope="row">Срок обучения оператора</th>
+                <td>Месяцы / годы</td>
+                <td class="is-recommended" style="color: var(--accent-glow);">Дни (базовые навыки)</td>
+              </tr>
+              <tr>
+                <th scope="row">Деформация листа</th>
+                <td>Выше</td>
+                <td class="is-recommended" style="color: var(--accent-glow);">Ниже за счёт локального нагрева</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-hint">← Пролистайте таблицу вправо →</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="cards-grid cards-grid--3">
+        <section>
+          <a href="index.html" class="site-footer__brand">DYNALASERS</a>
+          <p class="text-sm text-secondary" style="margin-top: 12px;">Аппараты 800–1800 Вт, гарантия 24 месяца, сервис в РФ.</p>
+        </section>
+        <nav aria-label="Навигация в подвале">
+          <h3 class="index" style="margin-bottom: 16px;">Навигация</h3>
+          <ul class="site-footer__list">
+            <li><a class="site-footer__link" href="index.html">Главная</a></li>
+            <li><a class="site-footer__link" href="catalog.html">Каталог</a></li>
+            <li><a class="site-footer__link" href="solutions.html">Отраслевые решения</a></li>
+            <li><a class="site-footer__link" href="service.html">Сервис и гарантия</a></li>
+            <li><a class="site-footer__link" href="videos.html">Видео</a></li>
+            <li><a class="site-footer__link" href="contacts.html">Контакты</a></li>
+          </ul>
+        </nav>
+        <section>
+          <h3 class="index" style="margin-bottom: 16px;">Контакты</h3>
+          <ul class="site-footer__list">
+            <li><a class="site-footer__link mono" href="tel:+70000000000">+7 (000) 000-00-00</a></li>
+            <li><a class="site-footer__link" href="mailto:info@dynalasers.ru">info@dynalasers.ru</a></li>
+          </ul>
+          <button type="button" class="btn-secondary btn-block" style="margin-top: 16px;" data-modal-open="lead-modal" data-intent="demo" data-title="Записаться на тест-драйв">Записаться на тест-драйв</button>
+        </section>
+      </div>
+      <div class="site-footer__bottom">
+        <p class="text-sm text-secondary">© 2026 Dynalasers. Все права защищены.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div id="lead-modal" class="modal" data-modal hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="lead-modal-title">
+    <div class="modal__overlay" data-modal-close></div>
+    <div class="modal__dialog" tabindex="-1">
+      <div class="modal__header">
+        <h2 id="lead-modal-title" class="modal__title">Запросить КП</h2>
+        <button type="button" class="modal__close" data-modal-close aria-label="Закрыть окно">✕</button>
+      </div>
+      <div class="modal__body">
+        <form class="form" data-lead-form method="post" novalidate>
+          <input type="hidden" name="intent" value="kp">
+          <div class="field">
+            <label class="field__label" for="lead-name">Имя</label>
+            <input class="input" id="lead-name" name="name" type="text" placeholder="Как к вам обращаться">
+          </div>
+          <div class="field">
+            <label class="field__label" for="lead-phone">Телефон</label>
+            <input class="input" id="lead-phone" name="phone" type="tel" placeholder="+7 900 123-45-67">
+          </div>
+          <div class="field">
+            <label class="field__label" for="lead-model">Модель или отрасль</label>
+            <select class="select" id="lead-model" name="model">
+              <option value="">Выберите вариант</option>
+              <option value="М30">М30 — 800 Вт</option>
+              <option value="М50">М50 — 1200 Вт</option>
+              <option value="М70">М70 — 1800 Вт</option>
+              <option value="D70">D70 — 1800 Вт</option>
+              <option value="Консультация">Нужна консультация</option>
+            </select>
+          </div>
+          <div class="modal__footer">
+            <button type="submit" class="btn-primary">Оставить заявку</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/app.js" defer></script>
+  <script>
+    (function () {
+      var form = document.getElementById('roi-form');
+      if (!form) return;
+      var fmt = new Intl.NumberFormat('ru-RU');
+      function calc() {
+        var welders = Math.max(1, Number(document.getElementById('roi-welders').value) || 1);
+        var salary = Math.max(0, Number(document.getElementById('roi-salary').value) || 0);
+        var gain = Math.min(90, Math.max(0, Number(document.getElementById('roi-gain').value) || 0));
+        var payroll = welders * salary;
+        var monthly = Math.round(payroll * (gain / 100));
+        var yearly = monthly * 12;
+        document.getElementById('roi-payroll').textContent = fmt.format(payroll) + ' ₽';
+        document.getElementById('roi-monthly').textContent = fmt.format(monthly) + ' ₽';
+        document.getElementById('roi-yearly').textContent = fmt.format(yearly) + ' ₽';
+      }
+      form.addEventListener('submit', function (e) { e.preventDefault(); calc(); });
+      form.addEventListener('input', calc);
+      calc();
+    })();
+  </script>
+</body>
+</html>
